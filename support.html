@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PlateCue Support</title>
-<meta name="description" content="Help with PlateCue: AI plate scans, barcode and manual logging, restoring purchases, managing subscriptions, and clearing local data.">
+<meta name="description" content="Help with PlateCue: AI scans, barcode and manual logging, restoring purchases, managing subscriptions, and clearing local data.">
 <meta name="theme-color" content="#0B1220">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:title" content="PlateCue Support">
-<meta property="og:description" content="Help with PlateCue: AI plate scans, barcode and manual logging, restoring purchases, managing subscriptions, and clearing local data.">
+<meta property="og:description" content="Help with PlateCue: AI scans, barcode and manual logging, restoring purchases, managing subscriptions, and clearing local data.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mannyorozco0508.github.io/platecue-site/">
 <link rel="stylesheet" href="styles.css">
@@ -63,10 +63,24 @@
     <h2 id="common-questions">Common questions</h2>
 
     <details open>
-      <summary>How do AI plate scans work, and can I edit the estimates?</summary>
+      <summary>How do AI scans work, and can I edit the estimates?</summary>
       <p>Tap Scan Plate on the Today screen, then take a photo or choose one from your photo library. PlateCue sends a resized copy of the photo to our server and on to our AI provider, Google Gemini, which estimates the foods, portions, protein, calories, carbs, fat, and meal cost.</p>
-      <p>Before anything is saved, the Review and Edit Meal screen lets you change the meal name, meal slot, portion size (0.5x, 1x, 1.5x, or 2x), any macro, and the cost. Photo estimates are approximate, so adjust anything that looks off. For best results, photograph the whole plate from above in good light.</p>
-      <p>Free users get 3 AI plate scans. PlateCue Pro unlocks unlimited scans, subject to fair use.</p>
+      <p>Before anything is saved, the Review and Edit Meal screen lets you change the meal name, meal slot, portion size (0.5x, 1x, 1.5x, or 2x), any macro, and the cost. You can also use Fix with text, such as "half the rice, actual cost $6.50". It replaces the numbers on screen, so use it before you edit by hand. Photo estimates are approximate, so adjust anything that looks off. For best results, photograph the whole plate from above in good light.</p>
+      <p>Free users get 3 AI scans. Each successful Plate, Describe, Fix with text, Label, Receipt, Menu, or Fridge request uses 1. Each Fridge scan includes 2 free regenerates, and after that each one uses 1. Failed tries do not count. PlateCue Pro unlocks unlimited AI scans, subject to fair use.</p>
+    </details>
+
+    <details>
+      <summary>What else can the AI features read?</summary>
+      <p><strong>Describe:</strong> Tap Describe and type what you ate, such as "2 eggs, 2 slices sourdough, $2.10". To say it instead, tap the microphone on your keyboard.</p>
+      <p><strong>Label:</strong> Photograph a Nutrition Facts label to fill in one serving. Add a cost if you like, then log it or save it to Saved Foods.</p>
+      <p><strong>Receipt:</strong> Photograph a grocery receipt to save the prices you paid. Fold away or cover card numbers, names, and addresses first. The photo is not saved.</p>
+      <p><strong>Menu:</strong> Photograph one page of a restaurant menu to get up to three high-protein, good-value dishes, checked against the protein, calories, and budget you have left. Macros are estimates, not the restaurant's numbers.</p>
+      <p><strong>Fridge:</strong> Tap Scan Fridge &amp; Pantry, then take or choose up to 3 photos, type what you have, or both. You get 3 meal ideas with estimated macros, cost, ingredients, and steps. Remove anything it got wrong, add what it missed, and tap Regenerate. Keep mail, prescriptions, and faces out of the photos, which are not saved. PlateCue cannot tell whether food is still safe to eat. Check use-by dates and allergen labels yourself, and cook raw meat, fish, and eggs to a safe temperature.</p>
+    </details>
+
+    <details>
+      <summary>What is the Price Book?</summary>
+      <p>It is a list of prices you paid, kept on your phone. Add prices from a receipt or by hand in Settings, then Price Book. When an AI estimate includes the same food and the price has a package weight, PlateCue uses your price instead of a typical one. Prices you state and restaurant prices are left alone. You can also log a grocery trip. It never counts toward your daily meal budget.</p>
     </details>
 
     <details>
@@ -77,8 +91,29 @@
     </details>
 
     <details>
+      <summary>How do Saved Meals, batch recipes, and Copy Yesterday work?</summary>
+      <p>Open a meal and tap Save as Saved Meal to log it again quickly later. With a batch recipe, you enter the ingredients, the total cost, and the number of containers, and PlateCue works out one serving. Copy Yesterday, on the Today screen, copies yesterday's meals, or just one meal such as breakfast. All of these are free.</p>
+    </details>
+
+    <details>
+      <summary>Can I track weight, water, and fiber?</summary>
+      <p>Yes. They are free, optional, and off until you turn them on in Settings. The High-Protein / GLP-1 Focus option moves protein, fiber, and water to the top of Today. It only changes what is shown. It gives no dosing or medical advice.</p>
+    </details>
+
+    <details>
+      <summary>How do streaks and reminders work?</summary>
+      <p>Your streak counts days with at least one logged meal. One missed day in any 7 days is a rest day and does not break it. Reminders for meals and water are optional, and you choose the times in Settings. If they do not arrive, check that notifications are allowed for PlateCue in your phone settings.</p>
+    </details>
+
+    <details>
+      <summary>How do I use Apple Health and the widgets?</summary>
+      <p><strong>Apple Health:</strong> On iPhone, turn it on in PlateCue's Settings and choose what to allow. PlateCue can read your weight and water, and save the calories, protein, carbs, fat, water, and weight you log. That data is not sent to us.</p>
+      <p><strong>Widgets:</strong> Touch and hold your Home Screen or Lock Screen, choose to edit or customize it, and look for PlateCue. The widgets show today's protein and food spend.</p>
+    </details>
+
+    <details>
       <summary>How do the protein and food budget rings work?</summary>
-      <p>Set your daily protein goal, calorie goal, and daily food budget during onboarding, or change them later in Settings. The protein ring fills as you log protein, and the budget ring fills as you log meal costs. If a meal has no cost, you can add it when you edit the meal.</p>
+      <p>Set your daily goals and food budget during setup, by hand or with the goal quiz, or change them later in Settings. Quiz results are estimates you can edit. The protein ring fills as you log protein, and the budget ring fills as you log meal costs. If a meal has no cost, you can add it when you edit the meal.</p>
     </details>
 
     <details>
@@ -105,18 +140,18 @@
 
     <details>
       <summary>Does PlateCue work offline?</summary>
-      <p>Yes for your diary, manual logging, goals, and swaps. AI plate scans, barcode lookups, and buying or restoring Pro need an internet connection.</p>
+      <p>Yes for your diary, manual logging, Saved Meals, recipes, weight, water, goals, reminders, and swaps. AI scans, barcode lookups, and buying or restoring Pro need an internet connection.</p>
     </details>
 
     <details>
       <summary>How do I clear my local data?</summary>
-      <p>Open Settings in PlateCue and tap Clear Local Data. This permanently deletes your meals, photos, and goals from your phone. It does not reset your free scans or cancel a subscription. Uninstalling the app also removes your local data. Copies may remain in your own phone backups. To ask us to delete anonymous purchase records held by RevenueCat, email <a href="mailto:rattlegolf@gmail.com?subject=PlateCue%20data%20deletion">rattlegolf@gmail.com</a>. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+      <p>Open Settings in PlateCue and tap Clear Local Data. This permanently deletes your meals, photos, saved meals, recipes, Price Book, grocery trips, weight, water, goals, and reminders from your phone. Entries already in Apple Health stay there until you delete them in the Health app. It does not reset your free scans or cancel a subscription. Uninstalling the app also removes your local data. Copies may remain in your own phone backups. To ask us to delete anonymous purchase records held by RevenueCat, email <a href="mailto:rattlegolf@gmail.com?subject=PlateCue%20data%20deletion">rattlegolf@gmail.com</a>. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
     </details>
 
     <div class="disclaimer">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16.5v.01"/></svg></div>
         <div><strong>Estimates only:</strong>
-        <p>PlateCue provides nutritional and cost estimates for informational purposes only. It is not medical or dietetic advice. Always check labels for allergens and nutrition facts, and talk to a doctor or registered dietitian before making changes to your diet.</p></div>
+        <p>PlateCue provides nutritional and cost estimates for informational purposes only. It is not medical, dietetic, or financial advice. Always check labels for allergens and nutrition facts, and talk to a doctor or registered dietitian before making changes to your diet.</p></div>
       </div>
 
     <h2 id="about">About</h2>
@@ -131,7 +166,7 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#065F46"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#lg)"/><circle cx="32" cy="32" r="20" fill="none" stroke="#D1FAE5" stroke-width="5" opacity=".45"/><circle cx="32" cy="32" r="20" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round" stroke-dasharray="94 126" transform="rotate(-90 32 32)"/><circle cx="32" cy="32" r="11" fill="#ECFDF5"/><path d="M27 32h10" stroke="#047857" stroke-width="3" stroke-linecap="round"/></svg>PlateCue</a>
-        <p>Snap a photo of your plate to get estimated protein, calories, carbs, fat, and meal cost. Your diary stays on your phone.</p>
+        <p>Snap or describe a meal to get estimated protein, calories, carbs, fat, fiber, and meal cost. Your diary stays on your phone.</p>
       </div>
       <div>
         <h4>Explore</h4>
@@ -153,7 +188,7 @@
     </div>
     <div class="footer-bottom">
       <p>&copy; 2026 Rattle Golf LLC, Scottsdale, Arizona, USA. PlateCue for iPhone (<code>com.rattlegolf.platecue</code>).</p>
-      <p>PlateCue provides nutritional and cost estimates for informational purposes only. It is not medical or dietetic advice. Talk to a doctor or registered dietitian before making changes to your diet. Open Food Facts is a trademark of its contributors; PlateCue is not affiliated with Open Food Facts. Screens and graphics on this site are illustrative previews with sample data.</p>
+      <p>PlateCue provides nutritional and cost estimates for informational purposes only. It is not medical, dietetic, or financial advice. Talk to a doctor or registered dietitian before making changes to your diet. Open Food Facts is a trademark of its contributors; PlateCue is not affiliated with Open Food Facts. Screens and graphics on this site are illustrative previews with sample data.</p>
     </div>
   </div>
 </footer>
